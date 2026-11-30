@@ -57,6 +57,16 @@
   tr.total td { font-weight: 900; background: #fffbd6; border-top: 2px solid var(--dark); }
   td.hi { font-weight: 900; color: var(--good); }
   td.lo { font-weight: 900; color: var(--red); }
+  /* 課題と改善案 */
+  table.issues { min-width: 760px; }
+  table.issues th, table.issues td { text-align: left; white-space: normal; vertical-align: top; line-height: 1.6; }
+  table.issues td:nth-child(1) { white-space: nowrap; font-weight: 700; }
+  table.issues td:nth-child(2) { width: 34%; }
+  table.issues td:nth-child(3) { width: 34%; }
+  table.issues td:nth-child(4) { white-space: nowrap; font-size: 12px; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin-bottom: 3px; }
+  .tag.now { background: #e3f3e8; color: #1f6b3a; }
+  .tag.ask { background: #fdeccf; color: #8a5300; }
   /* 横棒 */
   .bars { display: grid; gap: 6px; }
   .bar { display: grid; grid-template-columns: 9.5em 1fr 5.5em; align-items: center; gap: 8px; font-size: 13px; }
@@ -136,6 +146,7 @@
 
 <nav class="toc">
   <a href="#p-all">全体の結果</a>
+  <a href="#issues">課題と改善案</a>
   <a href="#p-ads">広告</a>
   <a href="#p-lp">LP</a>
   <a href="#p-form">予約フォーム</a>
@@ -177,6 +188,72 @@
     <li>新規・年代はデータライザー（MK32の「新規」「年代」）。年代は10歳ごとの区切り</li>
     <li>広告とLPの細かい分析（しっかり見た人・スクロール・ボタンなど）は11/13〜11/26のGA4・Clarityの数字です。全体の数字（広告費・人数・クーポン）は11/29までの最終の数字です</li>
   </ul>
+</section>
+
+<section id="issues">
+  <h2>課題と改善案（ウィンターセールにむけて）</h2>
+  <p class="lead">BFでわかったことと、次にやること。「すぐできる」はウィンターセール（12/4〜）に間に合わせるもの、「相談」は上司・担当の方と決めるものです。</p>
+  <div class="tablebox"><table class="issues">
+    <thead><tr><th>どこ</th><th>わかったこと</th><th>改善案</th><th>進め方</th></tr></thead>
+    <tbody>
+      <tr><td>目標</td>
+        <td>予約は4件、クーポンを使った会計は257伝票。BFのお客さまの多くは予約しないで来店している</td>
+        <td>ウィンターセールの目標を「予約数」ではなく「40歳以上の新規の数」と「クーポン伝票の数」で決める（BFの実績：40歳以上の新規 1日あたり約3.6件）</td>
+        <td><span class="tag ask">相談</span><br>上司</td></tr>
+      <tr><td>計測</td>
+        <td>一番多く使われた「2200円OFF」（182回）は店頭で自動でつく値引きなので、そのお客さまが何を見て来たかわからない。40歳以上の新規でも、2200円OFFが51回で一番多い</td>
+        <td>お会計のときに「何を見てご来店されましたか」を1問聞いてレジで選べるようにする。または、LINE・インスタなど広告ごとのクーポンを少しおトクにして、そちらを使ってもらう</td>
+        <td><span class="tag ask">相談</span><br>上司・お店</td></tr>
+      <tr><td>計測</td>
+        <td>LPの「電話予約」「地図・営業時間を見る」を押したあと、電話がつながったか・お店に来たかはわからない（地図を押した人226人・11/13〜26）</td>
+        <td>Googleビジネスプロフィールの「通話」「ルート検索」の数を、セールの前と期間中でくらべる。ウィンターセールLPでは、地図を押したときにお店の名前も記録する</td>
+        <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
+      <tr><td>計測</td>
+        <td>Yahoo!広告の予約の計測タグをGTMに入れたが、公開されて動いているかは未確認</td>
+        <td>GTMの公開バージョンと、Yahoo!広告の「コンバージョン測定」のタグの状況を確認する</td>
+        <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
+      <tr><td>計測</td>
+        <td>新規・年代は、データライザーで出せるとわかった（BFは終わってから集計）</td>
+        <td>同じ条件をデータライザーに保存しておき、セール中から毎週、新規と40歳以上の新規の数を見る</td>
+        <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
+      <tr><td>広告</td>
+        <td>Google検索（BF広告）の費用130,163円のうち、登録したキーワードで使われたのは10,590円（約8％）。残りの約9割は、GoogleのAIが広げた検索語などで使われた</td>
+        <td>AI最大化（検索語と行き先ページの拡張）をオフにするか、行き先ページの拡張だけオフにするかを決める</td>
+        <td><span class="tag ask">相談</span><br>Google広告の担当</td></tr>
+      <tr><td>広告</td>
+        <td>お店がない地域（北海道・大阪・愛知など）から約640人がLPに来ていた（全体の約5％・11/13〜26）</td>
+        <td>P-MAX・Yahoo!・メタの地域設定を、お店のある地域だけになっているか確認する</td>
+        <td><span class="tag now">すぐできる</span><br>飯田・担当</td></tr>
+      <tr><td>広告</td>
+        <td>Yahoo!ディスプレイから来た人の約9割は、LPの一番上だけ見て帰っていた（平均6秒）。11/18に停止</td>
+        <td>ウィンターセールの広告の配分案では、Yahoo!ディスプレイを入れていない（配分案は返事待ち）</td>
+        <td><span class="tag ask">相談</span><br>上司</td></tr>
+      <tr><td>広告</td>
+        <td>Google広告の「成果」に、来店の推計と、BFと関係ない「訪問サービスの申込」が入っている</td>
+        <td>セールの広告で何を「成果」として数えるか（来店・予約）を決める</td>
+        <td><span class="tag ask">相談</span><br>Google広告の担当</td></tr>
+      <tr><td>LP</td>
+        <td>一番上の画像（FV）が、押しても何も起きないのに988回押されていた。スマホで来た人の約半分は一番上だけ見て帰っている（11/13〜26）</td>
+        <td>FVを押したらお店さがしに移動するようにする。一番上に「期間」「何がおトクか」「近くのお店」をまとめる</td>
+        <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
+      <tr><td>LP</td>
+        <td>「地図・営業時間を見る」を押した人は226人で、「Web予約」の62人より多い（11/13〜26）</td>
+        <td>地図ボタンは残す。地図の近くに「予約すると待たずにご案内できます」など、予約するよさを書く</td>
+        <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
+      <tr><td>予約フォーム</td>
+        <td>お名前などの入力を始めた17人のうち、確認画面まで進んだのは5人（約29％・ザセールは約46％）。日時を選ぶところでも約4割がやめている（11/13〜26）</td>
+        <td>予約フォームの最初の画面に、セール期間と「Web予約は3日後から・お急ぎはお電話で」を書く。入力の項目を減らせないか相談する</td>
+        <td><span class="tag ask">相談</span><br>HPの担当（12/4までに）</td></tr>
+      <tr><td>予約フォーム</td>
+        <td>Web予約は多くのお店で「3日後から」しか取れない。セール最終日に間に合うのは、3日前までに予約した人だけ</td>
+        <td>セール中だけでも、翌日から予約できるようにできないか決める</td>
+        <td><span class="tag ask">相談</span><br>上司・お店</td></tr>
+      <tr><td>お店</td>
+        <td>40歳以上の新規が多かったお店：与野イオン店9・小平小川町店6・ザ・マーケットプレイス東大和店6・鴻巣東駅通り店5</td>
+        <td>このお店で、声かけや店頭の見せ方など、ほかと違うことをしていたか聞いて、ほかのお店にも伝える</td>
+        <td><span class="tag ask">相談</span><br>お店</td></tr>
+    </tbody>
+  </table></div>
 </section>
 
 <section id="summary">
