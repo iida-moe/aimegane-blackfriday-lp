@@ -120,6 +120,8 @@
   .gate button { width: 100%; font-size: 15px; font-weight: 700; background: var(--accent); border: 0; border-radius: 8px; padding: 10px; cursor: pointer; }
   .gate .e { color: var(--red); font-size: 13px; margin: 10px 0 0; display: none; }
   body.locked main, body.locked header { display: none; }
+  /* 11/30 表の中の「1日あたり」は合計の下に小さく */
+  td .s { display: block; font-size: .78em; font-weight: 400; color: #777; margin-top: 2px; }
 </style>
 </head>
 <body class="locked">
@@ -533,29 +535,28 @@
 
 <section id="sitebooking">
   <h2>サイト全体の予約（LPを通っていない予約もふくむ）</h2>
-  <p class="lead">アイメガネのサイトで予約が完了した数を、入口ごとに出しました（GA4）。</p>
+  <p class="lead">アイメガネのサイトで予約が完了した数を、入口ごとに出しました（GA4）。期間の長さがちがうので、下の小さい数字（1日あたり＝合計÷日数）でくらべてください。</p>
   <div class="tablebox"><table>
     <thead><tr><th>入口</th><th>BFの前<span class="s">10/30〜11/12・14日</span></th><th>BF<span class="s">11/13〜11/29・17日</span></th><th>ザセール<span class="s">8/7〜10/12・67日</span></th></tr></thead>
     <tbody>
-      <tr><td>GBP（Googleマップのお店のページ）</td><td>4</td><td class="lo">2</td><td>32</td></tr>
-      <tr><td>　うち「お店のページ」のリンク</td><td>4</td><td>2</td><td>25</td></tr>
-      <tr><td>　うち「予約」ボタン</td><td>0</td><td>0</td><td>7</td></tr>
-      <tr><td>Google自然検索</td><td>15</td><td>14</td><td>82</td></tr>
-      <tr><td>Yahoo!自然検索</td><td>8</td><td>5</td><td>34</td></tr>
-      <tr><td>直接</td><td>3</td><td>7</td><td>27</td></tr>
-      <tr><td>Google広告（②−2 SEM）</td><td>1</td><td>5</td><td>25</td></tr>
-      <tr><td>LINEリッチメニュー</td><td>3</td><td>6</td><td>21</td></tr>
-      <tr><td>P-MAX</td><td>0</td><td>0</td><td>12</td></tr>
-      <tr><td>そのほか</td><td>2</td><td>13</td><td>23</td></tr>
-      <tr class="total"><td>合計</td><td>36</td><td>52</td><td>256</td></tr>
-      <tr><td>1日あたりの予約</td><td>約2.6</td><td>約3.1</td><td>約3.8</td></tr>
-      <tr><td>1日あたりのGBPからの予約</td><td>約0.29</td><td class="lo">約0.12</td><td>約0.48</td></tr>
-    </tbody>
+      <tr><td>GBP（Googleマップのお店のページ）</td><td>4<span class="s">1日あたり 0.29</span></td><td class="lo">2<span class="s">1日あたり 0.12</span></td><td>32<span class="s">1日あたり 0.48</span></td></tr>
+      <tr><td>　うち「お店のページ」のリンク</td><td>4<span class="s">1日あたり 0.29</span></td><td>2<span class="s">1日あたり 0.12</span></td><td>25<span class="s">1日あたり 0.37</span></td></tr>
+      <tr><td>　うち「予約」ボタン</td><td>0<span class="s">1日あたり 0</span></td><td>0<span class="s">1日あたり 0</span></td><td>7<span class="s">1日あたり 0.1</span></td></tr>
+      <tr><td>Google自然検索</td><td>15<span class="s">1日あたり 1.1</span></td><td>14<span class="s">1日あたり 0.82</span></td><td>82<span class="s">1日あたり 1.2</span></td></tr>
+      <tr><td>Yahoo!自然検索</td><td>8<span class="s">1日あたり 0.57</span></td><td>5<span class="s">1日あたり 0.29</span></td><td>34<span class="s">1日あたり 0.51</span></td></tr>
+      <tr><td>直接</td><td>3<span class="s">1日あたり 0.21</span></td><td>7<span class="s">1日あたり 0.41</span></td><td>27<span class="s">1日あたり 0.4</span></td></tr>
+      <tr><td>Google広告（②−2 SEM）</td><td>1<span class="s">1日あたり 0.07</span></td><td>5<span class="s">1日あたり 0.29</span></td><td>25<span class="s">1日あたり 0.37</span></td></tr>
+      <tr><td>LINEリッチメニュー</td><td>3<span class="s">1日あたり 0.21</span></td><td>6<span class="s">1日あたり 0.35</span></td><td>21<span class="s">1日あたり 0.31</span></td></tr>
+      <tr><td>P-MAX</td><td>0<span class="s">1日あたり 0</span></td><td>0<span class="s">1日あたり 0</span></td><td>12<span class="s">1日あたり 0.18</span></td></tr>
+      <tr><td>そのほか</td><td>2<span class="s">1日あたり 0.14</span></td><td>13<span class="s">1日あたり 0.76</span></td><td>23<span class="s">1日あたり 0.34</span></td></tr>
+      <tr class="total"><td>合計</td><td>36<span class="s">1日あたり 2.6</span></td><td>52<span class="s">1日あたり 3.1</span></td><td>256<span class="s">1日あたり 3.8</span></td></tr>
+          </tbody>
   </table></div>
   <ul class="notes">
     <li>BFの期間のGBPからの予約は2件。1日あたりではBFの前の約4割（0.12÷0.29）、ザセールの約4分の1（0.12÷0.48）</li>
     <li>LPの「地図・営業時間を見る」はGoogleマップ（GBP）を開くボタン。226人が押しているが、GBPからの予約は期間中2件で、地図ボタンはGBP経由の予約にはつながっていなかった。地図を見てそのままお店に来た人がいたかどうかは測れていない</li>
     <li>GBPの「予約」ボタンからの予約は、ザセールでは7件、BFの前とBFでは0件。リンク先は要確認</li>
+    <li>休みの日（土日・祝日）の割合は、BFの前 5日/14日（約36％）・BF 7日/17日（約41％）・ザセール 25日/67日（約37％）で大きくはちがわないので、1日あたりでくらべられる。ザセールは夏（お盆・9月の連休）、BFの前とBFは11月で、季節はちがう</li>
     <li>入口は、予約を完了した訪問の入口（GA4の「セッションの参照元／メディア」）。「そのほか」はAI・DM・POP・ほかのサイトなど</li>
   </ul>
 </section>
