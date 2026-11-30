@@ -214,6 +214,10 @@
         <td>GTMの公開バージョンと、Yahoo!広告の「コンバージョン測定」のタグの状況を確認する</td>
         <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
       <tr><td>計測</td>
+        <td>GBPからの予約はBFの期間中2件（1日約0.12件）で、BFの前（約0.29件）・ザセール（約0.48件）より少ない。GBPの「予約」ボタンからの予約は、ザセールの7件のあと0件</td>
+        <td>GBPの管理画面で、「予約」ボタンのリンク先が正しいか確認する</td>
+        <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
+      <tr><td>計測</td>
         <td>新規・年代は、データライザーで出せるとわかった（BFは終わってから集計）</td>
         <td>同じ条件をデータライザーに保存しておき、セール中から毎週、新規と40歳以上の新規の数を見る</td>
         <td><span class="tag now">すぐできる</span><br>飯田</td></tr>
@@ -537,6 +541,35 @@
   <ul class="notes">
     <li>Web予約は多くの店で「3日後から」しか取れない。BF最終日（11/29）に間に合うのは、11/26ごろまでに予約した人だけ</li>
     <li>予約フォームを開いても、BFの期間（11/29まで）が書かれていない</li>
+  </ul>
+</section>
+
+<section id="sitebooking">
+  <h2>サイト全体の予約（LPを通っていない予約もふくむ）</h2>
+  <p class="lead">アイメガネのサイトで予約が完了した数を、入口ごとに出しました（GA4）。</p>
+  <div class="tablebox"><table>
+    <thead><tr><th>入口</th><th>BFの前<span class="s">10/30〜11/12・14日</span></th><th>BF<span class="s">11/13〜11/29・17日</span></th><th>ザセール<span class="s">8/7〜10/12・67日</span></th></tr></thead>
+    <tbody>
+      <tr><td>GBP（Googleマップのお店のページ）</td><td>4</td><td class="lo">2</td><td>32</td></tr>
+      <tr><td>　うち「お店のページ」のリンク</td><td>4</td><td>2</td><td>25</td></tr>
+      <tr><td>　うち「予約」ボタン</td><td>0</td><td>0</td><td>7</td></tr>
+      <tr><td>Google自然検索</td><td>15</td><td>14</td><td>82</td></tr>
+      <tr><td>Yahoo!自然検索</td><td>8</td><td>5</td><td>34</td></tr>
+      <tr><td>直接</td><td>3</td><td>7</td><td>27</td></tr>
+      <tr><td>Google広告（②−2 SEM）</td><td>1</td><td>5</td><td>25</td></tr>
+      <tr><td>LINEリッチメニュー</td><td>3</td><td>6</td><td>21</td></tr>
+      <tr><td>P-MAX</td><td>0</td><td>0</td><td>12</td></tr>
+      <tr><td>そのほか</td><td>2</td><td>13</td><td>23</td></tr>
+      <tr class="total"><td>合計</td><td>36</td><td>52</td><td>256</td></tr>
+      <tr><td>1日あたりの予約</td><td>約2.6</td><td>約3.1</td><td>約3.8</td></tr>
+      <tr><td>1日あたりのGBPからの予約</td><td>約0.29</td><td class="lo">約0.12</td><td>約0.48</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="notes">
+    <li>BFの期間のGBPからの予約は2件。1日あたりではBFの前の約4割（0.12÷0.29）、ザセールの約4分の1（0.12÷0.48）</li>
+    <li>LPの「地図・営業時間を見る」はGoogleマップ（GBP）を開くボタン。226人が押しているが、GBPからの予約は期間中2件で、地図ボタンはGBP経由の予約にはつながっていなかった。地図を見てそのままお店に来た人がいたかどうかは測れていない</li>
+    <li>GBPの「予約」ボタンからの予約は、ザセールでは7件、BFの前とBFでは0件。リンク先が変わっていないか確認が必要</li>
+    <li>入口は、予約を完了した訪問の入口（GA4の「セッションの参照元／メディア」）。「そのほか」はAI・DM・POP・ほかのサイトなど</li>
   </ul>
 </section>
 
