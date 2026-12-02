@@ -745,7 +745,7 @@
 (function () {
   var PASSWORD = 'aimegane01', KEY = 'bfreport_unlocked';
   var gate = document.getElementById('gate');
-  function unlock() { document.body.classList.remove('locked'); gate.style.display = 'none'; }
+  function unlock() { document.body.classList.remove('locked'); gate.style.display = 'none'; if (location.hash) { var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) setTimeout(function () { t.scrollIntoView(); }, 50); } } /* 12/2 共有リンクの #p-ads などへ、パスワード入力後に移動 */
   try { if (sessionStorage.getItem(KEY) === 'true') unlock(); } catch (e) {}
   document.getElementById('gateForm').addEventListener('submit', function (e) {
     e.preventDefault();
